@@ -1,89 +1,81 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Amy Hill's Resume
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Amy Hill
+Biology | Bioinformatics
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="hil22006@byui.edu">hil22006@byui.edu</a>
+| <a href="https://github.com/amy-hill28/Amy-Hill-s-DS-Portfolio">My GitHub page</a>
 </div>
 
 
-## Currently
+## Professional Summary
 
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Senior Biology student at Brigham Young University–Idaho with a Bioinformatics emphasis and experience in computational biology, statistical analysis, and Python/R programming. Skilled in biological data analysis, sequence analysis, and machine learning. Seeking opportunities in bioinformatics, health science, or IT.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`September 2022 - April 2027 (Expected)`
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+__Brigham Young University–Idaho__, Rexburg, Idaho
 
-- Sizar
+- Bachelor of Science in Biology, Bioinformatics Emphasis
+- GPA: 3.80
 
-`1667 - death`
-__Trinity College, Cambridge__
+## Technical Skills
 
-- Fellow
+- **Programming & Data Analysis:** Python, R, SQL, pandas, matplotlib
+- **Statistical Methods:** Biostatistics, Welch's t-tests, Q-Q plots, log fold change analysis
+- **Bioinformatics Tools:** BLAST, pairwise and multiple sequence alignment, phylogenetic analysis, HMM profiling, protein structure modeling
+- **Laboratory Techniques:** Microbiology, RNA sequencing, gel electrophoresis
+- **Other:** Microsoft Excel, data visualization, scientific writing, Canvas LMS, GitHub
 
+## Research & Academic Projects
 
+### Celiac Disease Genetic Research Presentation
 
-## Awards
+`April 2026 - July 2026`
 
-`2012`
-President, *Royal Society*, London, UK
+__Brigham Young University–Idaho__, Rexburg, Idaho
 
-Associate, *French Academy of Science*, Paris, France
-
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+- Reviewed research from 20+ peer-reviewed molecular biology publications to investigate genetic mechanisms underlying celiac disease.
+- Analyzed HLA-DQB1 and other genes using R to explore their roles in celiac disease.
+- Developed and delivered a technical presentation communicating genetic and molecular biology concepts.
 
 
-## Occupation
+## Professional Experience
 
-`1600`
-__Royal Mint__, London
+### Custodian
 
-- Warden
-- Minted coins
+`June 2026 - Present`
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+__Brigham Young University–Idaho__, Rexburg, Idaho
 
+- Maintained sanitation and cleanliness across 12+ restrooms and facilities in the Manwaring Center and Centre Square.
+- Restocked supplies, vacuumed, mopped, and removed waste to maintain clean and organized facilities.
 
+### Project-Based Intern | Haunted Half Marathon and 5K Run
+
+`April 2026 - July 2026`
+
+__Brigham Young University–Idaho__, Rexburg, Idaho
+
+- Initiated outreach to 30+ businesses through email, direct messages, and in-person communication to secure race sponsorships and build community partnerships.
+- Conducted 175+ direct-message sponsorship outreach attempts and maintained a tracking spreadsheet to document business contacts, responses, and follow-up opportunities.
+- Provided project updates and addressed sponsorship challenges during weekly team meetings to keep outreach efforts aligned with project goals.
+
+### Full-Time Volunteer Representative
+
+`May 2023 - November 2024`
+
+__The Church of Jesus Christ of Latter-day Saints__, San Jose, California
+
+- Established weekly goals and tracked individual progress throughout an 18-month service assignment.
+- Designed and delivered weekly lessons to 10+ individuals ages 8–65, adapting teaching approaches to different comprehension levels and learning needs.
+- Developed communication, leadership, mentoring, and organizational skills through consistent individual and group interactions.
 
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 2026 -->
